@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multiple Timers App
 
 A responsive multiple-timer web app built with semantic HTML, CSS Flexbox, and vanilla JavaScript.
@@ -25,3 +26,6 @@ No installation, libraries, frameworks, or build tools are required.
 
 ## Notes
 Browsers may block audio until the page has received a user interaction. Starting a timer is the interaction that enables the alert in most modern browsers.
+=======
+# multiple-timers-app
+>>>>>>> ca1bd02d540b65c6880c7446501439e635cad3f9
